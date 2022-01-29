@@ -5,4 +5,4 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sit
 # [package](https://pub.dev/)
 
 パッケージリポジトリ<br>
-ライブラリの検索で利用する。<br>
+ライブラリの検索等で利用する。<br>
