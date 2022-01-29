@@ -6,3 +6,6 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sit
 
 パッケージリポジトリ<br>
 ライブラリの検索等で利用する。<br>
+
+# [testing](https://docs.flutter.dev/cookbook/testing)
+テストコードの書き方<br>
