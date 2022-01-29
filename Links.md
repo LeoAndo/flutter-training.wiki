@@ -9,3 +9,11 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sit
 
 # [testing](https://docs.flutter.dev/cookbook/testing)
 テストコードの書き方<br>
+
+# Official youtube
+[flutterdev](https://www.youtube.com/c/flutterdev/videos)<br>
+[Flutter Widget of the Week](https://www.youtube.com/playlist?list=PLjxrf2q8roU23XGwz3Km7sQZFTdB996iG)<br>
+
+# [Official sample code](https://github.com/flutter/samples)
+
+# [Official codelab](https://docs.flutter.dev/codelabs)
