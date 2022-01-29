@@ -1,0 +1,3 @@
+https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sites#flutter%E3%81%A7%E5%A7%8B%E3%82%81%E3%82%8B%E3%82%A2%E3%83%97%E3%83%AA%E9%96%8B%E7%99%BA<br>
+
+上記のまとめサイトを参考に、必要な情報を整理する
