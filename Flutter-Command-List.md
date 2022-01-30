@@ -12,3 +12,7 @@ flutterのインストール状態やバージョンを確認するコマンド�
 # flutter create project_name
 
 CLIでflutterプロジェクトを作成する
+
+# flutter run
+
+アプリ実行を行う<br>
