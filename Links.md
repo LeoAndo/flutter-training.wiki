@@ -2,6 +2,9 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sit
 
 上記のまとめサイトを参考に、必要な情報を整理する<br>
 
+# [install](https://docs.flutter.dev/get-started/install)
+環境構築はこちらの公式サイトを参考に進める！<br>
+
 # [package](https://pub.dev/)
 
 パッケージリポジトリ<br>
