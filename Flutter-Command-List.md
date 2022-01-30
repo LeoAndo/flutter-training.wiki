@@ -9,7 +9,22 @@ flutterのインストール状態やバージョンを確認するコマンド�
 
 <img width="814" alt="スクリーンショット 2022-01-29 16 23 56" src="https://user-images.githubusercontent.com/16476224/151651858-4f26890c-81f9-455a-8201-962ec8d72080.png">
 
-# flutter create project_name
+# flutter pub add [PUB_NAME]
+
+最新バージョンのライブラリを追加する<br>
+CLIで実行が正常終了すれば、`pubspec.yaml`がアップデートされるので確認する！<br>
+
+example: <br>
+[pub_link](https://pub.dev/packages/english_words)<br>
+<p>
+<img width="825" alt="スクリーンショット 2022-01-30 21 18 51" src="https://user-images.githubusercontent.com/16476224/151699329-cb0ae2c3-d95e-4ec5-825d-4925d90f07b4.png">
+<img width="942" alt="スクリーンショット 2022-01-30 21 19 03" src="https://user-images.githubusercontent.com/16476224/151699326-c8f02f5a-4093-4be5-9e5d-d0b3c1c3daae.png">
+</p>
+
+
+
+
+# flutter create [PROJECT_NAME]
 
 CLIでflutterプロジェクトを作成する
 
