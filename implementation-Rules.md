@@ -1,0 +1,2 @@
+- [privateなクラスメソッドには、_つける](https://dart.dev/guides/language/language-tour#libraries-and-visibility)
+- [パッケージの追加はCLIで行う](https://github.com/LeoAndo/flutter-training/wiki/Flutter-Command-List#flutter-pub-add-pub_name)
