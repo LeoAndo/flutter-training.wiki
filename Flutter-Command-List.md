@@ -22,11 +22,26 @@ example: <br>
 </p>
 
 
+# flutter create --org [APPLICATION_ID] [PROJECT_NAME]
 
+CLIでflutterプロジェクトを作成する (application idあり)<br>
+ex:
+```
+flutter create --org com.kouzoh.mercari mercari_app
+```
+application id, bundle idのネーミングルールは以下の通り<br>
+- 2つ以上のセグメント(１つ以上のドット)が必要
+- 各セグメントは文字で始まる必要がある
+- 使用できる文字は英数字のみ(a-z, A-Z, 0-9)
 
 # flutter create [PROJECT_NAME]
 
-CLIでflutterプロジェクトを作成する
+CLIでflutterプロジェクトを作成する (application idなし)<br>
+ex:
+```
+flutter create mercari_app
+```
+
 
 # flutter run
 
