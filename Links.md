@@ -6,9 +6,10 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/appendix_sit
 環境構築はこちらの公式サイトを参考に進める！<br>
 
 # [package](https://pub.dev/)
-
 パッケージリポジトリ<br>
 ライブラリの検索等で利用する。<br>
+公式ではないが優秀なパッケージは以下。<br>
+https://pub.dev/publishers/dash-overflow.net/packages
 
 # [testing](https://docs.flutter.dev/cookbook/testing)
 テストコードの書き方<br>
