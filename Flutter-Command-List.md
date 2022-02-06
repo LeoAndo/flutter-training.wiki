@@ -46,3 +46,9 @@ flutter create mercari_app
 # flutter run
 
 アプリ実行を行う<br>
+
+# flutter packages pub run build_runner build
+自動生成ファイルの作成<br>
+
+# flutter packages pub run build_runner watch
+自動生成ファイルの作成(変更を監視)<br>
