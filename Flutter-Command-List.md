@@ -56,3 +56,6 @@ https://youtu.be/RaThk0fiphA?t=131<br>
 
 # flutter packages pub run build_runner watch
 自動生成ファイルの作成(変更を監視)<br>
+
+# flutter run --no-sound-null-safety
+Null saftyを考慮せずにアプリ実行する
