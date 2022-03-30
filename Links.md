@@ -29,6 +29,7 @@ https://pub.dev/publishers/dash-overflow.net/packages
 
 [flutter_book_samples](https://github.com/LeoAndo/flutter_book_samples)<br>
 [fluttercompletereference](https://fluttercompletereference.com/)<br>
+[Flutter x Riverpod でアプリ開発！実践入門](https://zenn.dev/riscait/books/flutter-riverpod-practical-introduction)
 
 # [Playgroud](https://dartpad.dev/?)
 
