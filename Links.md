@@ -27,7 +27,8 @@ https://pub.dev/publishers/dash-overflow.net/packages
 
 # books
 
-[flutter_book_samples](https://github.com/LeoAndo/flutter_book_samples)
+[flutter_book_samples](https://github.com/LeoAndo/flutter_book_samples)<br>
+[fluttercompletereference](https://fluttercompletereference.com/)<br>
 
 # [Playgroud](https://dartpad.dev/?)
 
