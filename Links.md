@@ -35,3 +35,7 @@ https://pub.dev/publishers/dash-overflow.net/packages
 
 # [cookbook](https://docs.flutter.dev/cookbook)
 https://github.com/flutter/codelabs<br>
+
+# 有識者一覧
+https://github.com/timsneath<br>
+https://github.com/RedBrogdon<br>
