@@ -68,3 +68,6 @@ gradleでいう、`assembleDebug`が実行される。デバッグapkの作成
 
 # flutter build apk —release
 gradleでいう、`assembleRelease`が実行される。リリースapkの作成
+
+# flutter build web --release
+web用のリリースビルド
