@@ -71,3 +71,24 @@ gradleでいう、`assembleRelease`が実行される。リリースapkの作成
 
 # flutter build web --release
 web用のリリースビルド
+
+# flutter pub upgrade
+pubspec.yamlファイルで登録しているパッケージを全部最新版にアップグレードする
+
+# flutter pub upgrade パッケージ名
+pubspec.yamlファイルで登録している指定のパッケージだけをアップグレードする
+
+# flutter pub downgrade
+pubspec.yamlファイルで登録しているパッケージを全部ダウングレードする
+
+# flutter pub downgrade パッケージ名
+pubspec.yamlファイルで登録している指定のパッケージだけをダウングレードする
+
+# flutter pub outdated
+どのパッケージをアップデートすればいいのか確認できる。
+
+- Current：自分が今使っているバージョン
+- Upgradable：アップグレードできる安定版のバージョン
+- Resolvable：自分が使っている他のパッケージとの整合性を考慮した上で、アップグレードできるバージョン
+- Latest：β版も含めた最新版
+<img width="800" alt="スクリーンショット 2023-02-05 20 19 41" src="https://user-images.githubusercontent.com/16476224/216815770-d2321eef-a95c-4d1c-a67d-a520f6da5a75.png">
