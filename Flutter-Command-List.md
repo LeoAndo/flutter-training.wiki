@@ -23,6 +23,8 @@ example: <br>
 <img width="942" alt="スクリーンショット 2022-01-30 21 19 03" src="https://user-images.githubusercontent.com/16476224/151699326-c8f02f5a-4093-4be5-9e5d-d0b3c1c3daae.png">
 </p>
 
+# flutter pub remove [PUB_NAME]
+パッケージのアンインストール
 
 # flutter create --org [APPLICATION_ID] [PROJECT_NAME]
 
