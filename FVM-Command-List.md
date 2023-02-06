@@ -4,3 +4,6 @@
 dart pub global activate fvm
 ````
 
+# refs
+https://fvm.app/<br>
+https://zenn.dev/altiveinc/articles/flutter-version-management<br>
