@@ -51,13 +51,13 @@ flutter create mercari_app
 
 アプリ実行を行う<br>
 
-# flutte pub run build_runner build
+# flutter pub run build_runner build
 自動生成ファイルの作成<br>
 
-# flutte pub run build_runner build --delete-conflicting-outputs
+# flutter pub run build_runner build --delete-conflicting-outputs
 自動生成時にコンフリクトとが発生した場合に、削除して再作成してくれるオプション付き。<br>
 
-# flutte pub run build_runner watch
+# flutter pub run build_runner watch
 自動生成ファイルの作成(変更を監視)<br>
 
 # flutter run --no-sound-null-safety
